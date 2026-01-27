@@ -1,3 +1,4 @@
+# 用 Jekyll 自动渲染所有 Markdown 文件
 # 1. 网站基础配置（非核心，但提升兼容性/可读性）
 title: Privacy Policy Site  # 网站标题（浏览器标签页/SEO显示，可改成你的应用名，比如"MyApp Privacy Policy"）
 description: Privacy Policy for My Application  # 网站描述（SEO用，可改成你的应用隐私协议描述）
